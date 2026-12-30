@@ -1,0 +1,9 @@
+{
+  "name": "feature-crew",
+  "version": "0.1.0",
+  "description": "Four focused agents (designer, coder, tester, committer) and one skill that runs them in order, with your approval before code is written and before anything is committed.",
+  "author": { "name": "pouya1364", "url": "https://github.com/pouya1364" },
+  "homepage": "https://github.com/pouya1364/feature-crew",
+  "license": "MIT",
+  "keywords": ["agents", "workflow", "design", "testing", "commit"]
+}
