@@ -1,0 +1,13 @@
+{
+  "name": "feature-crew",
+  "description": "feature-crew: take a change from design to local commit with four focused agents.",
+  "owner": { "name": "pouya1364", "url": "https://github.com/pouya1364" },
+  "plugins": [
+    {
+      "name": "feature-crew",
+      "description": "Designer, coder, tester and committer agents, plus a skill that runs them in order with your approval.",
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}

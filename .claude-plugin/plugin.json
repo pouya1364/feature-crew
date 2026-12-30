@@ -5,5 +5,6 @@
   "author": { "name": "pouya1364", "url": "https://github.com/pouya1364" },
   "homepage": "https://github.com/pouya1364/feature-crew",
   "license": "MIT",
-  "keywords": ["agents", "workflow", "design", "testing", "commit"]
+  "keywords": ["agents", "workflow", "design", "testing", "commit"],
+  "privacyPolicyUrl": "https://github.com/pouya1364/feature-crew/blob/main/PRIVACY.md"
 }

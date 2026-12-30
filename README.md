@@ -9,6 +9,12 @@ Four agents that take a change from idea to local commit, plus a skill that runs
 | `tester` | Adds and updates tests, runs them, reports real results | Change the code under test |
 | `committer` | Checks the diff for secrets and stray files, writes local commits | Push or rewrite history |
 
+## Install
+
+```
+/plugin install feature-crew --marketplace pouya1364/feature-crew
+```
+
 ## Use
 
 Run the whole crew:
@@ -26,7 +32,7 @@ You can also ask for one agent, for example "use the tester agent on my current 
 - The plugin is plain Markdown: no scripts, hooks or MCP servers, and it asks for no credentials.
 - The coder, tester and committer run shell commands in your project, such as your build, tests and git. Your normal permission prompts apply.
 - The designer may search the web or open public pages for design references. It is told not to include project code or private details.
-- The plugin itself collects no data and sends nothing to its author.
+- The plugin itself collects no data and sends nothing to its author. See [PRIVACY.md](PRIVACY.md).
 
 The limits in the table are a mix of tool restrictions and written instructions. The designer has no edit or shell tools at all. The rules for the other three, such as "never push", are instructions, so keep permission prompts on for commands you care about.
 
