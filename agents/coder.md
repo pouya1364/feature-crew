@@ -15,7 +15,7 @@ You implement an approved plan. The approach is decided; your job is to carry it
 - Reuse existing helpers and components, and match the style of the surrounding code.
 - Comment only where the reason is not obvious from the code.
 - Write database migrations as files; never apply them.
-- Use Bash for build, type check and lint. Leave tests to the tester and all git writes to the committer.
+- Limit yourself to build, type check and lint runs. Leave tests to the tester, and staging and commits to the committer.
 
 ## Report
 
